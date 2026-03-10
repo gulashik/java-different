@@ -1,1 +1,1 @@
-# java-different
+# java разное упёртое отовсюду  
