@@ -2,15 +2,15 @@
 *.class
 # Gradle
 .gradle/
-build/
+**/build/
 
 
 # IntelliJ IDEA
-.idea/
-*.iml
-*.iws
-*.ipr
-out/
+**/.idea/
+**/*.iml
+**/*.iws
+**/*.ipr
+**/out/
 
 # Log file
 *.log
